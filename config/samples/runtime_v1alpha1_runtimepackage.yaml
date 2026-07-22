@@ -1,0 +1,9 @@
+apiVersion: runtime.elainelab.dev/v1alpha1
+kind: RuntimePackage
+metadata:
+  labels:
+    app.kubernetes.io/name: runtime-package-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: runtimepackage-sample
+spec:
+  # TODO(user): Add fields here
